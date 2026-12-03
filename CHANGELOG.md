@@ -2,6 +2,10 @@
 
 ## Next
 
+# 1.13.9 (2026-11-29)
+
+- Fix ordering of _Parmenides_ and _Dialogues of the Dead_
+
 # 1.13.8 (2026-11-29)
 
 - Add last few week's minutes from missed meetings

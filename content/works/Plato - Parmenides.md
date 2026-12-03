@@ -5,7 +5,7 @@ slug = "plato-parmenides"
 # You can also override `title` and `authors`
 
 [extra]
-order = 39
+order = 50
 sort = "Parmenides"
 wikidata = "https://www.wikidata.org/wiki/Q1130762"
 wikipedia = "https://en.wikipedia.org/wiki/Parmenides_(dialogue)"
