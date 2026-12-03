@@ -5,7 +5,7 @@ slug = "lucian-dialogi-mortuorum"
 # You can also override `title` and `authors`
 
 [extra]
-order = 50
+order = 51
 sort = "Dialogues of the Dead"
 read_in_selection = true
 wikidata = "https://www.wikidata.org/wiki/Q1975147"
