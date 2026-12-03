@@ -2,6 +2,12 @@
 
 ## Next
 
+# 1.13.8 (2026-11-29)
+
+- Add last few week's minutes from missed meetings
+- Add Lucian and _Dialogues of the Dead_
+- Add today's meeting minutes
+
 ## 1.13.7 (2026-11-26)
 
 - Break up lessons into sub-decks so the file size is tractable
