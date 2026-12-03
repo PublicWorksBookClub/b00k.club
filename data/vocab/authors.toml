@@ -120,6 +120,12 @@ sort = "Madison, James"
 wikipedia = "https://en.wikipedia.org/wiki/James_Madison"
 wikidata = "https://www.wikidata.org/wiki/Q11813"
 
+[Lucian]
+label = "Lucian"
+sort = "Lucian"
+wikipedia = "https://en.wikipedia.org/wiki/Lucian"
+wikidata = "https://www.wikidata.org/wiki/Q177847"
+
 [Lucretius]
 label = "Lucretius"
 sort = "Lucretius"
