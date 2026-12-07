@@ -2,6 +2,12 @@
 
 ## Next
 
+# 1.13.10 (2026-12-07)
+
+- Add yesterday's meeting notes
+- Delete stale "attachments" directory in content/minutes
+- Make thumbnails of previous PDF's and update their meeting notes
+
 # 1.13.9 (2026-11-29)
 
 - Fix ordering of _Parmenides_ and _Dialogues of the Dead_
