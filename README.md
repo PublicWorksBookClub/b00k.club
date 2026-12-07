@@ -66,6 +66,15 @@ The front matter for each of the works use common english terms such as "Ancient
 
 **Note: controlled vocabulary that have non-ascii characters should use an ascii-ized name and a `label` field in their vocabulary. E.g. "Diogenes Laërtius" should be referred to as "Diogenes Laertius" for coding tasks, and access the `label = "Diogenes Laërtius"` for displaying the name correctly.**
 
+#### Thumbnails from PDF's
+
+It's easier to just document it here than to add it to the package scripts:
+
+```sh
+PATH_TO_PDF="2026-08-16 Nikita's Idyll \"The Goatherd and His Father\".pdf"
+sips -s format jpeg -z 600 424 $PATH_TO_PDF --out $PATH_TO_PDF.jpg
+```
+
 #### Linked Data Sources
 
 JSON-LD is designed for creating links between pieces of data representing relationships. Here are some sources that can be reused.
